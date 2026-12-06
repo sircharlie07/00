@@ -1,2 +1,2 @@
 # NALD.07STUDIO
-Music can be greater with us
+07STUDIO — AI Music Creation Studio
